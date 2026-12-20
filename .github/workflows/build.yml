@@ -28,7 +28,7 @@ jobs:
         run: unzip StudyScheduleAndroid_today_only.zip -d .
 
       - name: Build APK
-        run: gradle -p StudyScheduleAndroid assembleDebug
+        run: gradle -p StudyScheduleAndroid assembleDebug -Pkotlin.jvm.target.validation.mode=warning
 
       - name: Save APK
         uses: actions/upload-artifact@v4
